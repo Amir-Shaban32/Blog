@@ -70,18 +70,10 @@ dbURI=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/<dbname>
 SECRET_KEY=your_jwt_secret
 ```
 
-### 4. Seed the database (optional)
-
-To add sample blog posts, run:
-
-```sh
-node server/seed.js
-```
-
 ### 5. Start the server
 
 ```sh
-npm start
+npm run start
 ```
 
 Visit [http://localhost:3000](http://localhost:3000) in your browser.
@@ -101,6 +93,19 @@ views/           # EJS templates (layouts, partials, admin)
 .env             # Environment variables
 app.js           # Main application file
 ```
+
+---
+
+## Main Routes
+
+| Route        | Description                  | Example URL                                                                    |
+| ------------ | ---------------------------- | ------------------------------------------------------------------------------ |
+| `/`          | Home page (latest blogs)     | [http://localhost:3000/](http://localhost:3000/)                               |
+| `/post/:id`  | View single blog post        | [http://localhost:3000/blog/123](http://localhost:3000/blog/123)               |
+| `/search`    | Search blog posts            | [http://localhost:3000/search?query=js](http://localhost:3000/search?query=js) |
+| `/admin`     | Admin dashboard (login)      | [http://localhost:3000/admin](http://localhost:3000/admin)                     |
+| `/dashboard` | Admin dashboard (add/delete) | [http://localhost:3000/dashboard](http://localhost:3000/dashboard)             |
+| `/contact`   | My Contact Info.             | [http://localhost:3000/contact](http://localhost:3000/contact)                 |
 
 ---
 
