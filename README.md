@@ -107,3 +107,7 @@ app.js           # Main application file
 ## Author
 
 **Amir SH**
+
+## Project overview:
+
+![Blog Screenshot](FrontEnd/img/Blog1.png)
